@@ -7,3 +7,4 @@ export const postsTable = pgTable("posts", {
 });
 
 // npx drizzle-kit generate  - сгененерирует файл с миграциями SQL
+// npx drizzle-kit migrate  - 
