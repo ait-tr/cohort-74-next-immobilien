@@ -8,6 +8,13 @@
       "when": 1769428069291,
       "tag": "0000_secret_photon",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1769590882055,
+      "tag": "0001_wide_gateway",
+      "breakpoints": true
     }
   ]
 }
