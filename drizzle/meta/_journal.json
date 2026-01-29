@@ -15,6 +15,20 @@
       "when": 1769590882055,
       "tag": "0001_wide_gateway",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1769682948953,
+      "tag": "0002_brainy_forgotten_one",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1769686988429,
+      "tag": "0003_steep_solo",
+      "breakpoints": true
     }
   ]
 }
