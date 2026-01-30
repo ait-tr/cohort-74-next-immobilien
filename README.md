@@ -49,3 +49,13 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 // 6. страница где отображаются
 // 7. серверное действие для удаления
 // 8. добавить кнопку удаления с использованием server action
+
+
+Префиксы для названий коммитов
+- "fix: navlink to homepage" - испаравили что-то
+- "feat: delete btn for todos" - добавление нового функционала
+- "style: login page" - стилизовали страничку регистрации
+- "refactor: sum function" - отрефаторили функцию
+- "perf: sum function" - улучшили perfomance - сделали быстрее работала
+- "build: update config" - измения для того чтобы билд проходил
+- "chore: add biome" - работа по дому - настройка например eslint 
