@@ -14,4 +14,6 @@ export const authorizedLinks = [
   { href: "/profile", text: "Profile" },
   { href: "/todos/new", text: "Add todo" },
   { href: "/todos", text: "Todos" },
+  { href: "/real-estates", text: "Real Estates" },
+  { href: "/real-estates/new", text: "Add estate" },
 ];

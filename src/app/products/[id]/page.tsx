@@ -19,6 +19,7 @@ async function fetchProduct(id: string): Promise<Product> {
   return res.json();
 }
 
+
 const ProductPage = async ({ params }: { params: Promise<{ id: string }> }) => {
   const { id } = await params;
   const product = await fetchProduct(id);

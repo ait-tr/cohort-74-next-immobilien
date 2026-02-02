@@ -3,15 +3,24 @@ import SignInSignOut from "../sign-in-sign-out";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth/auth-options";
 import { authorizedLinks, links } from "./links";
+import ThemeToggle from "../theme-toggle";
 
 const generalLinks = links.map(({ href, text }) => (
-  <Link key={href} href={href} className="text-blue-700 hover:text-amber-600">
+  <Link
+    key={href}
+    href={href}
+    className="p-4 text-foreground hover:text-amber-600"
+  >
     {text}
   </Link>
 ));
 
 const navigationLinksAuthorized = authorizedLinks.map(({ href, text }) => (
-  <Link key={href} href={href} className="text-blue-700 hover:text-amber-600">
+  <Link
+    key={href}
+    href={href}
+    className="p-4 text-foreground hover:text-amber-600"
+  >
     {text}
   </Link>
 ));
@@ -36,6 +45,7 @@ export default async function NavBar() {
 
       {isCustomer && <Link href={"/about"}>Customer</Link>}
       <SignInSignOut />
+      <ThemeToggle />
     </nav>
   );
 }

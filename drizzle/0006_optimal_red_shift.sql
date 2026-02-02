@@ -1,0 +1,1 @@
+ALTER TABLE "real_estates" ADD COLUMN "price" numeric(10, 2) NOT NULL;
